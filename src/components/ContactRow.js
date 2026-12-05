@@ -1,7 +1,5 @@
 import React from 'react';
 import { Pressable, StyleSheet, Text } from 'react-native';
-
-// One tappable row in the contact list
 export default function ContactRow({ user, onPress }) {
   return (
     <Pressable
@@ -13,7 +11,6 @@ export default function ContactRow({ user, onPress }) {
     </Pressable>
   );
 }
-
 const styles = StyleSheet.create({
   row: {
     paddingHorizontal: 18,

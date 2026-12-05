@@ -4,10 +4,7 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 
 import ContactListScreen from './src/screens/ContactListScreen';
 import ContactDetailsScreen from './src/screens/ContactDetailsScreen';
-
-// Stack navigator: Contacts -> Details
 const Stack = createNativeStackNavigator();
-
 export default function App() {
   return (
     <NavigationContainer>
@@ -17,7 +14,6 @@ export default function App() {
           component={ContactListScreen}
           options={{ title: 'Contacts' }}
         />
-
         <Stack.Screen
           name="Details"
           component={ContactDetailsScreen}

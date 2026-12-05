@@ -1,7 +1,5 @@
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
-
-// Label + value pair on the details screen
 export default function DetailRow({ label, value }) {
   return (
     <View style={styles.row}>
@@ -10,7 +8,6 @@ export default function DetailRow({ label, value }) {
     </View>
   );
 }
-
 const styles = StyleSheet.create({
   row: {
     marginBottom: 10,

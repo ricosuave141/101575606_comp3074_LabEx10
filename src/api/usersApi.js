@@ -1,6 +1,4 @@
 const BASE_URL = 'https://jsonplaceholder.typicode.com';
-
-// GET /users - all contacts
 export async function getUsers() {
   const response = await fetch(`${BASE_URL}/users`);
 
@@ -10,8 +8,6 @@ export async function getUsers() {
 
   return await response.json();
 }
-
-// GET /users/{id} - one contact
 export async function getUser(id) {
   const response = await fetch(`${BASE_URL}/users/${id}`);
 
